@@ -8,6 +8,9 @@
       "Segoe UI Symbol", "Noto Color Emoji";
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
       "Courier New", monospace;
+    --color-red-200: oklch(88.5% 0.062 18.334);
+    --color-blue-200: oklch(88.2% 0.059 254.128);
+    --color-blue-500: oklch(62.3% 0.214 259.815);
     --color-gray-200: oklch(92.8% 0.006 264.531);
     --color-gray-300: oklch(87.2% 0.01 258.338);
     --color-gray-400: oklch(70.7% 0.022 261.325);
@@ -174,6 +177,9 @@
   .absolute {
     position: absolute;
   }
+  .fixed {
+    position: fixed;
+  }
   .relative {
     position: relative;
   }
@@ -182,6 +188,9 @@
   }
   .top-0 {
     top: 0px;
+  }
+  .bottom-0 {
+    bottom: 0px;
   }
   .left-6 {
     left: calc(var(--spacing) * 6);
@@ -254,6 +263,10 @@
     width: calc(var(--spacing) * 5);
     height: calc(var(--spacing) * 5);
   }
+  .size-6 {
+    width: calc(var(--spacing) * 6);
+    height: calc(var(--spacing) * 6);
+  }
   .size-8 {
     width: calc(var(--spacing) * 8);
     height: calc(var(--spacing) * 8);
@@ -261,6 +274,10 @@
   .size-10 {
     width: calc(var(--spacing) * 10);
     height: calc(var(--spacing) * 10);
+  }
+  .size-11 {
+    width: calc(var(--spacing) * 11);
+    height: calc(var(--spacing) * 11);
   }
   .size-20 {
     width: calc(var(--spacing) * 20);
@@ -277,11 +294,26 @@
   .h-17 {
     height: calc(var(--spacing) * 17);
   }
+  .h-20 {
+    height: calc(var(--spacing) * 20);
+  }
+  .h-22 {
+    height: calc(var(--spacing) * 22);
+  }
+  .h-50 {
+    height: calc(var(--spacing) * 50);
+  }
+  .h-80 {
+    height: calc(var(--spacing) * 80);
+  }
   .h-px {
     height: 1px;
   }
   .w-17 {
     width: calc(var(--spacing) * 17);
+  }
+  .w-fit {
+    width: fit-content;
   }
   .w-full {
     width: 100%;
@@ -398,6 +430,18 @@
   .bg-\[\#FAFAFC\] {
     background-color: #FAFAFC;
   }
+  .bg-blue-200 {
+    background-color: var(--color-blue-200);
+  }
+  .bg-blue-500 {
+    background-color: var(--color-blue-500);
+  }
+  .bg-red-200 {
+    background-color: var(--color-red-200);
+  }
+  .bg-white {
+    background-color: var(--color-white);
+  }
   .p-2 {
     padding: calc(var(--spacing) * 2);
   }
@@ -512,6 +556,9 @@
   .text-gray-400 {
     color: var(--color-gray-400);
   }
+  .text-white {
+    color: var(--color-white);
+  }
   .underline {
     text-decoration-line: underline;
   }
@@ -539,11 +586,20 @@
     }
   }
   @media (width >= 48rem) {
+    .md\:mx-5 {
+      margin-inline: calc(var(--spacing) * 5);
+    }
+    .md\:mx-9 {
+      margin-inline: calc(var(--spacing) * 9);
+    }
     .md\:flex-1 {
       flex: 1;
     }
     .md\:justify-between {
       justify-content: space-between;
+    }
+    .md\:px-9 {
+      padding-inline: calc(var(--spacing) * 9);
     }
   }
   @media (width >= 64rem) {
